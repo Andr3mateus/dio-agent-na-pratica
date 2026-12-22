@@ -78,22 +78,22 @@ Neste desafio, coloquei o DIO Agent em prática para estruturar minha transiçã
 
 ### Configure
 
-<img width="692" height="443" alt="image" src="https://github.com/user-attachments/assets/36bc36cc-af1a-4b00-aff8-259185f24cca" />
- 
+<img width="812" height="551" alt="image" src="https://github.com/user-attachments/assets/c7d4e348-d094-4f4e-b035-8028e2d018bc" />
 
+ 
 ### Estudar
 
-<img width="739" height="405" alt="image" src="https://github.com/user-attachments/assets/c1c934b9-8f09-4338-8c88-3a115c661d12" />
+<img width="773" height="681" alt="image" src="https://github.com/user-attachments/assets/8ca73061-9826-446e-8c4d-8d05e922faeb" />
 
 
 ### Praticar
 
-<img width="661" height="405" alt="image" src="https://github.com/user-attachments/assets/acfa3ef1-11b0-4abb-bfb9-1a1f2dbf83bf" />
+<img width="775" height="557" alt="image" src="https://github.com/user-attachments/assets/528e4427-c62d-4ece-8fca-7d55c754e1d9" />
 
 
 ### Planejar
 
-<img width="655" height="406" alt="image" src="https://github.com/user-attachments/assets/23e2dcce-b91a-482b-a7da-b6b6a67f45ad" />
+<img width="774" height="707" alt="image" src="https://github.com/user-attachments/assets/acaac230-54d1-4994-93c2-ed7a374e63dd" />
 
 
 ### Como foi para você
