@@ -74,7 +74,7 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
+Neste desafio, coloquei o DIO Agent em prática para estruturar minha transição de carreira para a área de dados e tecnologia, aproveitando minha rotina de 1 hora de estudo por dia. O agente me ajudou a organizar o ambiente, esclarecer conceitos, destravar dúvidas práticas e montar um plano de estudos focado em resultado.
 
 ### Configure
 
