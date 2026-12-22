@@ -98,4 +98,4 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Usar o DIO Agent pela primeira vez foi muito prático e direto. Em vez de só tirar dúvidas no chat, o agente ajudou a transformar instruções em entregas organizadas, como o plano de estudos estruturado e os arquivos prontos para acompanhar a evolução. Isso economiza tempo e deixa o aprendizado muito mais mão na massa.
